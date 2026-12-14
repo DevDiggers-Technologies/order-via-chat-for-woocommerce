@@ -68,6 +68,10 @@ if ( ! class_exists( 'DDWCPVW_Admin_Dashboard' ) ) {
 					'slug'                    => 'ddwcpvw-dashboard',
 					'plugin_name'             => $plugin_name,
 					'upgrade_url'             => 'https://devdiggers.com/product/woocommerce-purchase-via-whatsapp/',
+					// Free keeps no order or message records, so the search finds screens and settings only.
+					'search'                  => [
+						'placeholder' => esc_html__( 'Search settings like your WhatsApp number, button text or message', 'devdiggers-order-via-chat-for-woocommerce' ),
+					],
 					'menus'                   => [
 						'dashboard'     => [
 							'label'    => esc_html__( 'Dashboard', 'devdiggers-order-via-chat-for-woocommerce' ),
