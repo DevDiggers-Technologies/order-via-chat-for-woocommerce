@@ -6,6 +6,8 @@ Free WooCommerce plugin by [DevDiggers](https://devdiggers.com/). Customers send
 - **Pro:** https://devdiggers.com/product/woocommerce-purchase-via-whatsapp/
 - **Docs:** https://docs.devdiggers.com/woocommerce-purchase-via-whatsapp/
 
+[Watch the plugin video on YouTube](https://www.youtube.com/watch?v=DGE_4gDALfQ)
+
 ## Features
 
 - Order on WhatsApp button on product, shop and cart pages (classic cart and Cart block)
