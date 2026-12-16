@@ -349,8 +349,9 @@ The build configuration is in `webpack.config.js` and `babel.config.js`. Two thi
 * Added: AI assistants (MCP). Ask Claude, ChatGPT, Cursor, VS Code or any MCP client how many WhatsApp order requests you got, which products people ask for most, why a product has no WhatsApp button, or for a settings summary, with a WhatsApp ordering review prompt.
 * Added: An optional AI tool to exclude a product from WhatsApp ordering or allow it again. It stays off until you turn on Allow changes.
 * Added: DevDiggers Plugins > AI & MCP page. Connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any MCP client by signing in and clicking Allow in WordPress, with nothing to copy. Turn each plugin and each write tool on or off, try tools in the Try panel and check the activity log.
+* Added: A Search button in the plugin header (or press Ctrl/Cmd + K) that finds settings such as your WhatsApp number, button text or message from any plugin screen.
 * Improved: Dashboard cards show the previous period's figure and a short note under every number, and say "None in the previous period" instead of a misleading 100% change.
-* Improved: Updated the DevDiggers framework to 1.3.0. On edit screens the title bar with Save stays visible while you scroll on desktop.
+* Improved: Updated the DevDiggers framework to 1.3.1. On edit screens the title bar with Save stays visible while you scroll on desktop.
 * Fixed: Charts and pickers no longer break when a theme or plugin replaces the shared select2 script.
 
 = 1.0.0 =
